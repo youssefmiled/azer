@@ -1,2 +1,1 @@
-# azer
-
+Ce projet consiste à développer une interface utilisateur professionnelle pour un jeu interactif, inspirée de l’expérience fluide de Fruit Ninja. L’objectif est d’améliorer l’ergonomie, la navigation, les animations et l’esthétique afin d’offrir une expérience utilisateur claire, intuitive et agréable.
